@@ -7,7 +7,8 @@
     per1 per2 per3 per4 - persona
     sum1 sum2 sum3 sum4 - suministro
     comida mecanico medico oxigeno - clase
-    pet1 pet2 pet3 pet4 pet5 pet6 pet7 pet8 pet9 pet10 pet11 pet12 - peticion)
+    pet1 pet2 pet3 pet4 pet5 pet6 pet7 pet8 pet9 pet10 pet11 pet12 - peticion
+  )
   (:init
     ; mapa (caminos en ambos sentidos)
     (camino as4 al2) (camino al2 as4)
@@ -20,10 +21,12 @@
     (camino as3 as1) (camino as1 as3)
     (camino as2 as4) (camino as4 as2)
     (camino as6 as4) (camino as4 as6)
+
     ; rovers
     (estacionado r1 as5) (= (plazas r1) 2)
     (estacionado r2 as2) (= (plazas r2) 2)
     (estacionado r3 as4) (= (plazas r3) 2)
+
     ; recursos disponibles
     (en per1 as5) (es per1 medico) (= (ocupa per1) 1)
     (en sum1 al1) (es sum1 comida) (= (ocupa sum1) 2)
@@ -33,6 +36,7 @@
     (en sum3 al1) (es sum3 oxigeno) (= (ocupa sum3) 2)
     (en per4 as3) (es per4 medico) (= (ocupa per4) 1)
     (en sum4 al1) (es sum4 comida) (= (ocupa sum4) 2)
+    
     ; peticiones
     (pendiente pet1) (pide pet1 medico as5)
     (pendiente pet2) (pide pet2 comida as6)
