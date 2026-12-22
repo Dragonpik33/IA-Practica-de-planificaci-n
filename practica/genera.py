@@ -59,8 +59,8 @@ def pddl(e, nivel, nombre, metrica=None):
         if nivel >= 1: s += f" (= (plazas {r}) 2)"
         if nivel >= 2: s += f" (= (combustible {r}) {f})"
         o.append(s)
-    if nivel == 2:  # turnos: r1 -> r2 -> ...
-        rs = list(e["rovers"])
+    if nivel >= 2: # turnos: r1 -> r2 -> ... (en la ext3, antes eligen peticion los recursos)
+        rs = (list(e["recursos"]) if nivel >= 3 else []) + list(e["rovers"])
         o.append("    " + " ".join([f"(activo {rs[0]})"] + [f"(siguiente {a} {b})" for a, b in zip(rs, rs[1:])]))
     o.append("    ; recursos disponibles")
     for c, (k, b) in e["recursos"].items():

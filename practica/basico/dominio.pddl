@@ -9,7 +9,7 @@
     (camino ?a ?b - base) ; se puede ir directamente de a a b
     (estacionado ?r - rover ?b - base) ; posicion actual del rover
     (en ?c - recurso ?b - base) ; recurso esperando en una base
-    (cargado ?c - recurso ?r - rover)  ; recurso a bordo del rover
+    (cargado ?c - recurso ?r - rover) ; recurso a bordo del rover
     (es ?c - recurso ?k - clase) ; clase del recurso (medico, comida...)
     (pide ?p - peticion ?k - clase ?a - asentamiento) ; a pide una unidad de k
     (pendiente ?p - peticion) ; peticion aun no servida

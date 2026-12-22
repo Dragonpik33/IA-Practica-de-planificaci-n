@@ -10,22 +10,22 @@
     persona suministro - recurso
   )
   (:predicates
-    (camino ?a ?b - base)                 ; se puede ir directamente de a a b
-    (estacionado ?r - rover ?b - base)    ; posicion actual del rover
-    (en ?c - recurso ?b - base)           ; recurso esperando en una base
-    (cargado ?c - recurso ?r - rover)     ; recurso a bordo del rover
-    (es ?c - recurso ?k - clase)          ; clase del recurso (medico, comida...)
+    (camino ?a ?b - base) ; se puede ir directamente de a a b
+    (estacionado ?r - rover ?b - base) ; posicion actual del rover
+    (en ?c - recurso ?b - base) ; recurso esperando en una base
+    (cargado ?c - recurso ?r - rover) ; recurso a bordo del rover
+    (es ?c - recurso ?k - clase) ; clase del recurso (medico, comida...)
     (pide ?p - peticion ?k - clase ?a - asentamiento) ; a pide una unidad de k
-    (pendiente ?p - peticion)             ; peticion aun no servida
-    (entregado ?c - recurso)              ; recurso ya asignado a una peticion
-    (activo ?r - rover)                   ; rover que tiene el turno
-    (siguiente ?r ?s - rover); s recibe el turno despues de r
+    (pendiente ?p - peticion) ; peticion aun no servida
+    (entregado ?c - recurso) ; recurso ya asignado a una peticion
+    (activo ?r - rover) ; rover que tiene el turno
+    (siguiente ?r ?s - rover) ; s recibe el turno despues de r
   )
   (:functions
-    (plazas ?r - rover)        ; plazas libres del rover (2 = vacio)
-    (ocupa ?c - recurso)       ; plazas que ocupa: persona 1, suministro 2
-    (combustible ?r - rover)   ; movimientos que le quedan al rover
-    (combustible-gastado)      ; total gastado por todos los rovers
+    (plazas ?r - rover) ; plazas libres del rover (2 = vacio)
+    (ocupa ?c - recurso) ; plazas que ocupa: persona 1, suministro 2
+    (combustible ?r - rover) ; movimientos que le quedan al rover
+    (combustible-gastado) ; total gastado por todos los rovers
   )
 
   (:action mover
