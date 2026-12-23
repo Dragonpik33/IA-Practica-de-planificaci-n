@@ -17,7 +17,7 @@
     (es ?c - recurso ?k - clase) ; clase del recurso (medico, comida...)
     (pide ?p - peticion ?k - clase ?a - asentamiento) ; a pide una unidad de k
     (pendiente ?p - peticion) ; peticion aun no servida
-    (entregado ?c - recurso) ; recurso ya asignado a una peticion
+    (entregado ?c - recurso) ; recurso ya entregado en su destino
     (activo ?r - rover) ; rover que tiene el turno
     (siguiente ?r ?s - rover) ; s recibe el turno despues de r
   )

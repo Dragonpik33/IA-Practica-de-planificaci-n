@@ -1,7 +1,7 @@
 #!/bin/bash
 # Resuelve todos los problemas con Fast Forward / Metric-FF y guarda las trazas.
 # Uso: FF=/ruta/ff METRICFF=/ruta/metric-ff OPT="-O" ./ejecutar_ff.sh
-# OPT: opciones de optimizacion de vuestra version (ejecutad Metric-FF sin argumentos para verlas)
+# OPT: opciones de optimizacion de Metric-FF (si se ejecuta sin argumentos, las muestra todas)
 # PESOS: pesos de la busqueda g + 3h en la ext2 (por defecto Metric-FF usa g + 5h, que mira menos el coste)
 # Ext3: primero g + 2h (mejor calidad) durante INTENTO segundos; si no acaba, g + 7h (mas rapida)
 cd "$(dirname "$0")"; mkdir -p trazas

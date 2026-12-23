@@ -6,7 +6,7 @@ import random, sys, os
 AQUI = os.path.dirname(os.path.abspath(__file__))
 PERSONAL, SUMIN = ["medico", "mecanico"], ["oxigeno", "comida"]
 
-# Escenario 1: disenado a mano (mapa dibujable, 2 rovers, 6 recursos, 9 peticiones)
+# Escenario 1: disenado a mano (mapa dibujable, 2 rovers, 6 recursos, 10 peticiones)
 ESC1 = dict(
     almacenes=["al1", "al2"], asentamientos=["as1", "as2", "as3", "as4"],
     caminos=[("al1","as1"),("as1","as2"),("as2","al2"),("as2","as3"),("as3","as4"),("al2","as4")],
