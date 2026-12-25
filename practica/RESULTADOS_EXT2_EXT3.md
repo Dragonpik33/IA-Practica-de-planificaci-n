@@ -29,7 +29,8 @@ Mejores compromisos posibles (pérdida, mov.):
 | Problema | Con turnos | Sin turnos |
 |---|---|---|
 | Ext. 2, esc. 1, minimizando | 8 mov., 172 estados | 8 mov., 448 estados |
-| Ext. 2, esc. 2, minimizando | 16 mov., 10639 estados | sin plan |
+| Ext. 2, esc. 2, minimizando, g + 3h | 16 mov., 0,1 s | sin plan en 60 s |
+| Ext. 2, esc. 2, minimizando, g + 5h | 22 mov., 0,02 s | 21 mov., 18 s |
 | Ext. 2, esc. 1, sin minimizar | 10 mov. | 8 mov. |
 | Ext. 2, esc. 2, sin minimizar | 27 mov. | 22 mov. |
 | Ext. 3, esc. 2, solo prioridad | 3 / 35 | sin plan |
