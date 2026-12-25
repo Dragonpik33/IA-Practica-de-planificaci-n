@@ -1,0 +1,105 @@
+
+ff: parsing domain file
+domain 'MARTE' defined
+ ... done.
+ff: parsing problem file
+problem 'MARTE-EXT3-2-PRIO' defined
+ ... done.
+
+
+metric established (normalized to minimize): ((1.00*[RF0](PRIORIDAD-PERDIDA)) - () + 0.00)
+
+checking for cyclic := effects --- OK.
+
+ff: search configuration is  best-first on 1*g(s) + 2*h(s) where
+    metric is ((1.00*[RF0](PRIORIDAD-PERDIDA)) - () + 0.00)
+
+advancing to distance:   23
+                         22
+                         20
+                         19
+                         18
+                         17
+                         16
+                         15
+                         14
+                         12
+                         11
+                         10
+                          9
+                          8
+                          7
+                          6
+                          5
+                          4
+                          3
+                          2
+                          1
+                          0
+
+ff: found legal plan as follows
+
+step    0: CARGAR R1 PER1 AS5
+        1: MOVER R1 AS5 AL2
+        2: MOVER R1 AL2 AS5
+        3: MOVER R1 AS5 AL2
+        4: MOVER R1 AL2 AS5
+        5: MOVER R1 AS5 AL2
+        6: MOVER R1 AL2 AS5
+        7: MOVER R1 AS5 AL2
+        8: MOVER R1 AL2 AS5
+        9: MOVER R1 AS5 AL2
+       10: MOVER R1 AL2 AS5
+       11: MOVER R1 AS5 AL2
+       12: MOVER R1 AL2 AS5
+       13: ENTREGAR R1 PER1 MEDICO PET1 AS5
+       14: PASAR-TURNO R1 R2
+       15: CARGAR R2 PER2 AS2
+       16: ENTREGAR R2 PER2 MEDICO PET7 AS2
+       17: MOVER R2 AS2 AS4
+       18: MOVER R2 AS4 AL1
+       19: CARGAR R2 SUM4 AL1
+       20: MOVER R2 AL1 AS4
+       21: MOVER R2 AS4 AL1
+       22: MOVER R2 AL1 AS4
+       23: MOVER R2 AS4 AL1
+       24: MOVER R2 AL1 AS4
+       25: MOVER R2 AS4 AL1
+       26: MOVER R2 AL1 AS4
+       27: ENTREGAR R2 SUM4 COMIDA PET9 AS4
+       28: MOVER R2 AS4 AL1
+       29: CARGAR R2 SUM1 AL1
+       30: MOVER R2 AL1 AS4
+       31: MOVER R2 AS4 AS6
+       32: ENTREGAR R2 SUM1 COMIDA PET8 AS6
+       33: PASAR-TURNO R2 R3
+       34: MOVER R3 AS4 AL1
+       35: CARGAR R3 SUM3 AL1
+       36: MOVER R3 AL1 AS4
+       37: MOVER R3 AS4 AS2
+       38: MOVER R3 AS2 AS1
+       39: ENTREGAR R3 SUM3 OXIGENO PET6 AS1
+       40: CARGAR R3 PER3 AS1
+       41: ENTREGAR R3 PER3 MECANICO PET5 AS1
+       42: MOVER R3 AS1 AS3
+       43: CARGAR R3 PER4 AS3
+       44: ENTREGAR R3 PER4 MEDICO PET3 AS3
+       45: MOVER R3 AS3 AS1
+       46: MOVER R3 AS1 AS2
+       47: MOVER R3 AS2 AS4
+       48: MOVER R3 AS4 AS6
+       49: MOVER R3 AS6 AL3
+       50: CARGAR R3 SUM2 AL3
+       51: MOVER R3 AL3 AS6
+       52: MOVER R3 AS6 AS5
+       53: ENTREGAR R3 SUM2 OXIGENO PET4 AS5
+     
+
+time spent:    0.00 seconds instantiating 356 easy, 0 hard action templates
+               0.00 seconds reachability analysis, yielding 82 facts and 164 actions
+               0.00 seconds creating final representation with 82 relevant facts, 8 relevant fluents
+               0.00 seconds computing LNF
+               0.00 seconds building connectivity graph
+               0.28 seconds searching, evaluating 49462 states, to a max depth of 0
+               0.28 seconds total time
+

@@ -1,0 +1,36 @@
+
+ff: parsing domain file
+domain 'MARTE' defined
+ ... done.
+ff: parsing problem file
+problem 'MARTE-EXT3-2-COMB-C' defined
+ ... done.
+
+
+metric established (normalized to minimize): ((1.00*[RF0](PRIORIDAD-PERDIDA)10.00*[RF1](COMBUSTIBLE-GASTADO)) - () + 0.00)
+
+checking for cyclic := effects --- OK.
+
+ff: search configuration is  best-first on 1*g(s) + 2*h(s) where
+    metric is ((1.00*[RF0](PRIORIDAD-PERDIDA)10.00*[RF1](COMBUSTIBLE-GASTADO)) - () + 0.00)
+
+advancing to distance:   32
+                         30
+                         29
+                         28
+                         27
+                         26
+                         25
+                         24
+                         23
+                         22
+                         21
+                         20
+                         19
+                         18
+                         17
+                         16
+                         15
+                         14
+                         13
+                         12
